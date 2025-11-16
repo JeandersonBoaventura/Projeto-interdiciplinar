@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuário Técnico</title>
+    <link rel="stylesheet" href="usuario.css">
+</head>
+<body>
+
+       <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div><a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="pedido.html">Pedido</a></li>
+            <li><a href="pagamento.html">Pagamento</a></li>
+            <li><a href="historico.html">Histórico</a></li>
+            <li><a href="seguranca.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+
+    <div class="main-content-wrapper">
+        <div class="info-box">
+            <h1 class="page-title">MINHAS INFORMAÇÕES</h1>
+            
+            <form class="user-form">
+    
+    <div class="form-grid">
+        
+        <div class="form-column">
+            <label for="nome">NOME</label>
+            <input type="text" id="nome" placeholder="Maria Aparecida das Graças">
+
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" placeholder="000.000.000-00">
+
+            <label for="celular">CELULAR</label>
+            <div class="input-with-icon">
+                <input type="text" id="celular" placeholder="(99) 99999-9999">
+                <i class="fas fa-pencil-alt edit-icon"></i> 
+            </div>
+        </div>
+
+        <div class="form-column">
+            <label for="email">EMAIL</label>
+            <div class="input-with-icon">
+                <input type="email" id="email" placeholder="maria.gracas@exemplo.com">
+                <i class="fas fa-pencil-alt edit-icon"></i>
+            </div>
+
+            <label for="cod">COD</label>
+            <input type="text" id="cod" placeholder="123456789" readonly>
+        </div>
+
+    </div>
+</form>
+
+            </div>
+    </div>
+
+</body>
+</html>

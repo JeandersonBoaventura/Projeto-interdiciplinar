@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="historico.css">
+    <title>Histórico</title>
+</head>
+<body>
+  <!-- MENU SUPERIOR -->
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div>
+        <a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="pedido.html">Pedido</a></li>
+            <li><a href="pagamento.html">Pagamento</a></li>
+            <li><a href="historico.html">Histórico</a></li>
+            <li><a href="seguranca.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+    <div class="container">
+
+        <h2>HISTÓRICO</h2>
+
+        <div class="mes">
+            <strong>MÊS:</strong> 
+            <select id="mesSelect">
+                <option value="01/2025">01/2025</option>
+                <option value="02/2025">02/2025</option>
+                <option value="03/2025">03/2025</option>
+                <option value="04/2025">04/2025</option>
+                <option value="05/2025">05/2025</option>
+            </select>
+        </div>
+
+        <table>
+    <tr>
+        <th>DATA</th>
+        <th>TOTAL DE HORAS FEITA</th>
+        <th>STATUS</th>
+        <th>DESCRIÇÃO</th>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="recusado">RECUSADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="aprovado">APROVADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="aprovado">APROVADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="aprovado">APROVADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="aprovado">APROVADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="aprovado">APROVADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+
+    <tr>
+        <td data-label="DATA">29/03/2025</td>
+        <td data-label="TOTAL DE HORAS FEITA">15H</td>
+        <td data-label="STATUS" class="recusado">RECUSADO</td>
+        <td data-label="DESCRIÇÃO">---</td>
+    </tr>
+</table>
+
+        <!-- PAGINAÇÃO -->
+        <div class="pagination">
+            <span class="active">1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>&gt;</span>
+        </div>
+
+    </div>
+
+</body>
+</html>

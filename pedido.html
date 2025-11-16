@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="pedido.css">
+    <script src="pedido.js" defer></script>
+    <title>Solicitar Horas</title>
+</head>
+<body>
+  <!-- MENU SUPERIOR -->
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div><a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="pedido.html">Pedido</a></li>
+            <li><a href="pagamento.html">Pagamento</a></li>
+            <li><a href="historico.html">Histórico</a></li>
+            <li><a href="seguranca.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+    <!-- CONTEÚDO CENTRAL -->
+    <div class="container">
+        <h2>SOLICITAR HORAS</h2>
+
+        <form class="form-box">
+            <label>DATA</label>
+            <input type="date">
+
+            <label>TOTAL DE HORAS A CUMPRIR</label>
+            <input type="number" placeholder="Digite a quantidade de horas">
+
+            <label>JUSTIFICATIVA</label>
+            <textarea placeholder="Descreva sua justificativa"></textarea>
+
+            <div class="buttons">
+                <button type="button" class="cancelar">CANCELAR PEDIDO</button>
+                <button type="button" class="enviar">ENVIAR PEDIDO</button>
+            </div>
+            <p id="mensagem" class="mensagem"></p>
+        </form>
+    </div>
+
+</body>
+</html>

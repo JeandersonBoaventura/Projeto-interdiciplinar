@@ -1,0 +1,232 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8EBF2; 
+    color: #4A4A4A;
+}
+
+/* --- 1. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;}
+
+.logo-placeholder {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #B0B0B0;
+    letter-spacing: 1px;
+}
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.help-link:hover { text-decoration: underline; }
+
+/* --- 2. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: #004080;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.5rem 1.2rem;
+    display: block;
+    font-weight: 500;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent; 
+    margin: 0 15px;
+}
+
+.nav-links li a:hover {
+    color: #709CE3;
+}
+
+
+.icons { 
+    display: flex;
+    gap: 2rem;
+}
+
+.icons img {
+    /* Aqui você define o novo tamanho. Exemplo: */
+    width: 30px; 
+    height: 30px;
+}
+/* --- 3. Conteúdo Principal (Dashboard e Cards) --- */
+.dashboard-container {
+    display: flex;
+    gap: 2rem;
+    padding: 2.5rem;
+    width: 100%;
+}
+/* Centraliza o card na tela */
+.dashboard-container.centered-content {
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem 2.5rem;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.extra-hours-card {
+    flex-basis: 75%; 
+    min-width: 700px;
+    padding: 1.5rem 2rem 2.5rem 2rem;
+}
+
+.extra-hours-card h2 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Estilo da Tabela de Horas Extras */
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hours-table thead tr {
+    background-color: #004080;
+    color: #FFFFFF;
+}
+
+.hours-table th {
+    padding: 1rem 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* Alinhamento das Colunas da Tabela Principal */
+.hours-table .col-name { width: 40%; }
+.hours-table .col-total { width: 15%; }
+.hours-table .col-day { width: 25%; }
+.hours-table .col-action { width: 20%; text-align: center; } 
+
+.hours-table tbody tr {
+    border-bottom: 1px solid #E8EBF2;
+}
+
+.hours-table td {
+    padding: 1.5rem 1rem;
+    color: #4A4A4A;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+/* Estilo do Botão Responder */
+.respond-button {
+    background-color: transparent;
+    color: #777777;
+    border: 1px solid #CCCCCC;
+    padding: 0.6rem 1.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 120px;
+    transition: background-color 0.2s, border-color 0.2s;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.respond-button:hover {
+    border-color: #004080;
+    color: #004080;
+}
+
+
+/* --- 4. Estilos do Modal Principal (Frame 7) --- */
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2.5rem;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4A4A4A;
+    margin-bottom: 1.5rem;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #777;
+}
+
+/* Tabela de Detalhes no Modal */
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}

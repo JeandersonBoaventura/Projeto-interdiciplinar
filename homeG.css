@@ -1,0 +1,158 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8EBF2; 
+    color: #4A4A4A;
+}
+
+/* --- 1. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;}
+
+.logo-placeholder {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #B0B0B0;
+    letter-spacing: 1px;
+}
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.help-link:hover { text-decoration: underline; }
+
+/* --- 2. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: #004080;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.5rem 1.2rem;
+    display: block;
+    font-weight: 500;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent; 
+    margin: 0 15px;
+}
+
+.nav-links li a:hover {
+    color: #709CE3;
+}
+
+
+.icons { 
+    display: flex;
+    gap: 2rem;
+}
+
+.icons img {
+    /* Aqui você define o novo tamanho. Exemplo: */
+    width: 30px; 
+    height: 30px;
+}
+
+/* --- 3. Conteúdo Principal e Cards (HOME) --- */
+.dashboard-container {
+    display: flex;
+    /* Centraliza os cards no meio da tela */
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 2.5rem;
+    width: 100%;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    /* Garante que ambos os cards tenham a mesma largura */
+    flex-basis: 40%;
+    min-width: 350px; 
+}
+
+.card h2 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* --- 4. Estilos das Tabelas nos Cards --- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.data-table td {
+    padding: 0.8rem 0;
+    color: #4A4A4A;
+    font-size: 1rem;
+    font-weight: 500;
+    border-bottom: 1px solid #E8EBF2;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none; /* Remove a borda da última linha */
+}
+
+/* Tabela Funcionários: Ajuste fino para o nome ficar à esquerda */
+.employees-table td:first-child {
+    text-align: left;
+    font-weight: 700;
+    color: #000000; /* Nome mais escuro */
+}
+.employees-table td:last-child {
+    text-align: right;
+    color: #4A4A4A;
+}
+
+/* --- 5. Estilo "Ativar o" --- */
+.activar-o {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    color: #999;
+    z-index: 1;
+}

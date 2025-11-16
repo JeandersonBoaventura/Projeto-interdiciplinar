@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico - Fortes</title>
+    <link rel="stylesheet" href="historicog.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div> <a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="homeG.html" class="active">Home</a></li>
+            <li><a href="solicitacaoG.html">Solicitações</a></li>
+            <li><a href="avaliacaoG.html">Avaliação</a></li>
+            <li><a href="historicoG.html">Histórico</a></li>
+            <li><a href="segurancaG.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+
+    <main class="dashboard-container centered-content">
+
+        <section class="card extra-hours-card history-card">
+            <h2>HISTÓRICO</h2>
+
+            <div class="history-filters">
+                <div class="filter-group">
+                    <label for="employee-name">NOME:</label>
+                    <input type="text" id="employee-name" value="CHITÃOZINHO RODRIGUES" class="filter-input">
+                </div>
+                <div class="filter-group">
+                    <label for="month-filter">MÊS:</label>
+                    <input type="text" id="month-filter" value="03/2025" class="filter-input month-input">
+                </div>
+            </div>
+
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th class="col-data">DATA</th>
+                        <th class="col-horas">TOTAL DE HORAS</th>
+                        <th class="col-aval">AVALIAÇÃO</th>
+                        <th class="col-desc">DESCRIÇÃO</th>
+                        <th class="col-total-mes" rowspan="2">TOTAL DE HORAS MENSAIS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>27/03/2025</td>
+                        <td>2H</td>
+                        <td class="status-muitobom">MUITO BOM</td>
+                        <td>----</td>
+                        <td class="total-horas-mes" rowspan="5">23H</td>
+                    </tr>
+                    <tr>
+                        <td>28/03/2025</td>
+                        <td>1H</td>
+                        <td class="status-bom">BOM</td>
+                        <td>----</td>
+                    </tr>
+                    <tr>
+                        <td>29/03/2025</td>
+                        <td>1H</td>
+                        <td class="status-bom">BOM</td>
+                        <td>----</td>
+                    </tr>
+                    <tr>
+                        <td>30/03/2025</td>
+                        <td>1H</td>
+                        <td class="status-muitobom">MUITO BOM</td>
+                        <td>----</td>
+                    </tr>
+                    <tr>
+                        <td>31/03/2025</td>
+                        <td>3H</td>
+                        <td class="status-muitobom">MUITO BOM</td>
+                        <td>----</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    
+    <div class="activar-o">
+        Ativar o
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+/* --- ESTILOS GERAIS/BASE --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E8EBF2; /* Cor de fundo das suas telas */
+    color: #4A4A4A;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* --- CABEÇALHO SUPERIOR (Reutilizado) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* --- WRAPPER E CENTRALIZAÇÃO --- */
+.main-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+/* 100vh menos a altura do cabeçalho */
+    min-height: calc(100vh - 80px); 
+    padding: 20px;
+}
+
+.form-box {
+    width: 500px; 
+    padding: 60px 70px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 500;
+    color: #4A4A4A;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- LABELS E INPUTS DO FORMULÁRIO --- */
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #333;
+}
+
+input::placeholder {
+    color: #B0B0B0;
+    font-size: 14px;
+}
+
+/* --- BOTÕES --- */
+.btn-confirmar {
+    width: 100%;
+    padding: 15px;
+    margin-top: 50px;
+    background: #004080; /* Azul escuro principal */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-confirmar:hover {
+    background: #002d59;
+}
+
+.btn-confirmar.small {
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+/* Atualização no CSS para que o link (<a>) se pareça com o botão (button) */
+.btn-confirmar {
+    /* Garante que o link ocupe toda a largura */
+    display: block; 
+    /* Remove o sublinhado padrão de links */
+    text-decoration: none; 
+    /* Garante que o texto fique centralizado */
+    text-align: center; 
+
+    /* Mantendo seus estilos existentes: */
+    width: 100%;
+    padding: 15px;
+    margin-top: 50px;
+    background: #004080; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* --- ESTILOS DO POP-UP (MODAL) --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    text-align: center;
+}
+
+.modal-title {
+    font-size: 20px;
+    color: #4A4A4A;
+    margin-bottom: 30px;
+}
+
+.code-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.code-input {
+    width: 50px; /* Largura pequena para os dígitos */
+    height: 50px;
+    text-align: center;
+    font-size: 24px;
+    border: none;
+    border-bottom: 2px solid #ccc; /* Linha de baixo como na imagem */
+    margin: 0;
+    padding: 0;
+}

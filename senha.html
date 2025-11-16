@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperação de Senha</title>
+    <link rel="stylesheet" href="senha.css">
+    <script src="senh.js" defer></script>
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div><a href="#" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <div id="step-forgot" class="main-wrapper active">
+        <div class="form-box">
+            <h1 class="title">ESQUECEU A SENHA</h1>
+            
+            <label for="name">NOME</label>
+            <input type="text" id="name" placeholder="NOME COMPLETO">
+            
+            <label for="email">E-MAIL</label>
+            <input type="email" id="email-forgot" placeholder="SEU.EMAIL@EXEMPLO.COM">
+
+            <button id="btn-send-code" class="btn-confirmar">RECEBER CÓDIGO</button>
+        </div>
+    </div>
+
+    <div id="step-new-password" class="main-wrapper hidden">
+        <div class="form-box">
+            <h1 class="title">CADASTRAR NOVA SENHA</h1>
+            
+            <label for="new-password">NOVA SENHA</label>
+            <input type="password" id="new-password" required>
+            
+            <label for="confirm-new-password">CONFIRME A SENHA</label>
+            <input type="password" id="confirm-new-password" required>
+
+           <a href="login.html" class="btn-confirmar">CONFIRMAR</a>
+        </div>
+    </div>
+    
+    <div id="modal-code" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 class="modal-title">Digite o código</h2>
+            <div class="code-inputs">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+            </div>
+            <button id="btn-confirm-code" class="btn-confirmar small">CONFIRMAR</button>
+        </div>
+    </div>
+</body>
+</html>

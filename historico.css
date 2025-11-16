@@ -1,0 +1,172 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8EBF2; 
+    color: #4A4A4A;
+}
+
+/* --- 1. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;}
+
+.logo-placeholder {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #B0B0B0;
+    letter-spacing: 1px;
+}
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.help-link:hover { text-decoration: underline; }
+
+/* --- 2. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: #004080;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.5rem 1.2rem;
+    display: block;
+    font-weight: 500;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent; 
+    margin: 0 15px;
+}
+
+.nav-links li a:hover {
+    color: #709CE3;
+}
+
+
+.icons { 
+    display: flex;
+    gap: 2rem;
+}
+
+.icons img {
+    /* Aqui você define o novo tamanho. Exemplo: */
+    width: 30px; 
+    height: 30px;
+}
+/* CONTAINER */
+.container {
+    margin: 50px auto;
+    width: 60%;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px #ccc;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* MÊS */
+.mes {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {    
+    padding: 10px solid;
+    padding: 10px;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    table thead {
+        display: none;
+    }
+
+    table tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    table td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+    }
+
+    table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+    }
+}
+
+/* STATUS */
+.aprovado {
+    color: green;
+    font-weight: bold;
+}
+
+.recusado {
+    color: red;
+    font-weight: bold;
+}
+
+/* PAGINAÇÃO */
+.pagination {
+    margin-top: 20px;
+}
+
+.pagination span {
+    margin: 0 6px;
+    cursor: pointer;
+}
+
+.pagination .active {
+    font-weight: bold;
+}

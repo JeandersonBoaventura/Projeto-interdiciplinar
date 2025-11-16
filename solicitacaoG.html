@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitações - Horas Extras</title>
+    <link rel="stylesheet" href="solicitacao.css">
+    <script src="solicitacaoG.js" defer></script>
+</head>
+<body>
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div> <a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="homeG.html" class="active">Home</a></li>
+            <li><a href="solicitacaoG.html">Solicitações</a></li>
+            <li><a href="avaliacaoG.html">Avaliação</a></li>
+            <li><a href="historicoG.html">Histórico</a></li>
+            <li><a href="segurancaG.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+
+    <main class="dashboard-container centered-content">
+
+        <section class="card extra-hours-card">
+            <h2>HORAS EXTRAS</h2>
+            <table class="hours-table">
+                <thead>
+                    <tr>
+                        <th class="col-name">NOME</th>
+                        <th class="col-total">TOTAL DE HORAS</th>
+                        <th class="col-day">DIA</th>
+                        <th class="col-action">SOLICITAÇÃO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>XORORÓ RODRIGUES</td>
+                        <td>2H</td>
+                        <td>31/03/2025</td>
+                        <td><button class="respond-button" onclick="openModal('XORORÓ RODRIGUES')">RESPONDER</button></td>
+                    </tr>
+                    <tr>
+                        <td>CHITÃOZINHO RODRIGUES</td>
+                        <td>2H</td>
+                        <td>31/03/2025</td>
+                        <td><button class="respond-button" onclick="openModal('CHITÃOZINHO RODRIGUES')">RESPONDER</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <div id="responseModal" class="modal-backdrop" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span id="modalEmployeeName"></span>
+                <button class="close-button" onclick="closeModal()">×</button>
+            </div>
+
+            <table class="details-table">
+                <thead>
+                    <tr>
+                        <th>DATA</th>
+                        <th>TOTAL DE HORAS</th>
+                        <th>JUSTIFICATIVA</th>
+                        <th>STATUS</th>
+                        <th>AVALIAÇÃO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>30/08/2025</td>
+                        <td>2H</td>
+                        <td>...</td>
+                        <td><span class="status status-pendente" onclick="openActionModal(event)">PENDENTE</span></td>
+                        <td>NEUTRO</td>
+                    </tr>
+                    <tr>
+                        <td>29/02/2025</td>
+                        <td>2H</td>
+                        <td>...</td>
+                        <td><span class="status status-recusado">RECUSADO</span></td>
+                        <td>NEUTRO</td>
+                    </tr>
+                    <tr>
+                        <td>30/08/2025</td>
+                        <td>2H</td>
+                        <td>...</td>
+                        <td><span class="status status-aprovado">APROVADO</span></td>
+                        <td>MUITO BOM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="actionModal" class="action-modal-backdrop" style="display: none;">
+        <div class="action-modal-content">
+            <button class="action-button button-recusar" onclick="selectAction('RECUSAR')">RECUSAR</button>
+            <button class="action-button button-aprovar" onclick="selectAction('APROVAR')">APROVAR</button>
+        </div>
+    </div>
+    
+    <div class="activar-o">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

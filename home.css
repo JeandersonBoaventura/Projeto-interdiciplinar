@@ -1,0 +1,147 @@
+ *{ box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8EBF2; 
+    color: #4A4A4A;
+}
+
+/* --- 1. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.help-link:hover { text-decoration: underline; }
+
+/* --- 2. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: #004080;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.5rem 1.2rem;
+    display: block;
+    font-weight: 500;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent; 
+    margin: 0 15px;
+}
+
+.nav-links li a:hover {
+    color: #709CE3;
+}
+
+
+/* Exemplo da correção no seu CSS */
+.icons { 
+    display: flex;
+    gap: 2rem;
+}
+
+.icons img {
+    /* Aqui você define o novo tamanho. Exemplo: */
+    width: 30px; 
+    height: 30px;
+}
+
+/* Remova .nav-icons e .nav-icons i ou a se eles ainda existirem */
+
+/* --- 3. Conteúdo Principal (Dashboard) --- */
+.dashboard-container {
+    display: flex;
+    gap: 2rem;
+    padding: 2.5rem;
+    width: 100%;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #4A4A4A;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.saldo-card {
+    flex-basis: 35%;
+    text-align: center;
+}
+.saldo-valor {
+    color: #3CB371;
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin-top: 2rem;
+}
+
+.historico-card {
+    flex-basis: 65%;
+}
+
+.historico-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.historico-table thead tr {
+    background-color: #004080;
+    color: #FFFFFF;
+}
+.historico-table th {
+    padding: 0.8rem 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.historico-table tbody tr {
+    border-bottom: 1px solid #E8EBF2;
+}
+.historico-table tbody tr:last-child { border-bottom: none; }
+.historico-table td {
+    padding: 1.2rem 1rem;
+    color: #4A4A4A;
+}
+
+.status { font-weight: 700; }
+.status-aprovado { color: #3CB371; }
+.status-recusado { color: #D9534F; }
+.status-pendente { color: #CC5500; }

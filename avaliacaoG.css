@@ -1,0 +1,340 @@
+:root {
+    --cor-primaria: #004080; /* Azul Forte */
+    --cor-fundo: #E8EBF2;       /* Cinza-azulado de fundo */
+    --cor-texto: #4A4A4A;        /* Cinza escuro para texto */
+    --cor-verde-aprovado: #3CB371;
+    --cor-vermelho-recusado: #D9534F;
+    --cor-laranja-pendente: #CC5500;
+    --cor-branco: #FFFFFF;
+    --cor-cinza-borda: #D0D5DD; /* Cinza claro para bordas */
+}
+
+/* --- 2. Reset Básico e Estilo do Corpo --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    min-height: 100vh;
+}
+
+/* --- 3. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: var(--cor-branco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2.5rem; /* 1rem de padding (altura/baixo) */
+    border-bottom: 1px solid var(--cor-fundo);
+}
+
+.header-logo {
+    height: 40px; /* Altura fixa para o logo */
+    width: auto;
+}
+
+.help-link {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.help-link:hover {
+    text-decoration: underline;
+}
+
+/* --- 4. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem; /* Padding laterais */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    padding: 1.2rem 1.2rem; /* Padding para altura dos links */
+    display: block;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent;
+    transition: background-color 0.2s ease;
+}
+
+.nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-links li a.active {
+    /* Cor de destaque para o item ativo (como nas suas imagens) */
+    border-bottom-color: var(--cor-cinza-borda); 
+}
+
+/* Ícones da Navegação */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* Espaço entre os ícones */
+    padding-right: 1rem;
+}
+
+.icons .icon img {
+    width: 24px;
+    height: 24px;
+    /* Converte a imagem PNG para branco para combinar com a nav */
+    filter: brightness(0) invert(1); 
+    transition: opacity 0.2s ease;
+}
+
+.icons .icon a:hover img {
+    opacity: 0.8;
+}
+
+/* --- 5. Conteúdo Principal e Cards --- */
+.dashboard-container {
+    padding: 2.5rem;
+}
+
+.centered-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card {
+    background-color: var(--cor-branco);
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+.extra-hours-card {
+    max-width: 1000px; /* Limita a largura do card na tela */
+}
+
+.card h2 {
+    color: var(--cor-texto);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* --- 6. Tabela Principal (Solicitações) --- */
+.hours-table,
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hours-table thead,
+.details-table thead {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+}
+
+.hours-table th,
+.details-table th {
+    padding: 0.8rem 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.hours-table tbody tr,
+.details-table tbody tr {
+    border-bottom: 1px solid var(--cor-fundo);
+}
+
+.hours-table tbody tr:last-child,
+.details-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.hours-table td,
+.details-table td {
+    padding: 1.2rem 1rem;
+    color: var(--cor-texto);
+    vertical-align: middle;
+}
+
+/* Largura das colunas da tabela principal */
+.hours-table .col-name { width: 40%; }
+.hours-table .col-total { width: 20%; }
+.hours-table .col-day { width: 20%; }
+.hours-table .col-action { width: 20%; text-align: center; }
+
+/* Botão "RESPONDER" */
+.respond-button {
+    background-color: transparent;
+    border: 2px solid var(--cor-primaria);
+    color: var(--cor-primaria);
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.respond-button:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+}
+
+/* --- 7. Modal de Resposta (POPUP 1) --- */
+
+/* Fundo escuro do modal */
+.modal-backdrop {
+    display: none; /* Escondido por padrão (controlado por JS) */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Fundo preto semi-transparente */
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Conteúdo (card) do modal */
+.modal-content {
+    background-color: var(--cor-branco);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 900px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--cor-cinza-borda);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+#modalEmployeeName {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cor-primaria);
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: #aaa;
+    cursor: pointer;
+    line-height: 1; /* Alinha o "X" perfeitamente */
+}
+
+.close-button:hover {
+    color: var(--cor-texto);
+}
+
+/* Cores de Status (usadas na tabela do modal) */
+.status {
+    font-weight: 700;
+}
+.status-pendente {
+    color: var(--cor-laranja-pendente);
+    cursor: pointer;
+    text-decoration: underline; /* Indica que é clicável */
+}
+.status-aprovado {
+    color: var(--cor-verde-aprovado);
+}
+.status-recusado {
+    color: var(--cor-vermelho-recusado);
+}
+.status-muitobom {
+    color: var(--cor-verde-aprovado);
+    font-style: italic;
+}
+.status-neutro {
+    color: var(--cor-texto);
+    font-style: italic;
+}
+
+
+/* --- 8. Modal de Ação (POPUP 2 - Aprovar/Recusar) --- */
+.action-modal-backdrop {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); /* Fundo mais sutil */
+    z-index: 1010; /* Fica SOBRE o primeiro modal */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-modal-content {
+    background-color: var(--cor-branco);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.action-button {
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--cor-branco);
+    transition: opacity 0.2s ease;
+}
+
+.action-button:hover {
+    opacity: 0.8;
+}
+
+.button-recusar {
+    background-color: var(--cor-vermelho-recusado);
+}
+
+.button-aprovar {
+    background-color: var(--cor-verde-aprovado);
+}
+
+/* --- 9. Classes Utilitárias (Extras) --- */
+.activar-o {
+    display: none; /* Escondendo a div extra do seu HTML */
+}
+
+/* Nota: O seu JS (avaliacao.js) precisará controlar o 'display' 
+   dos elementos .modal-backdrop e .action-modal-backdrop, 
+   mudando de 'none' para 'flex' para exibi-los.
+*/

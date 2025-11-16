@@ -1,0 +1,247 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8EBF2; 
+    color: #4A4A4A;
+}
+
+/* --- 1. Cabeçalho Superior (Logo e Ajuda) --- */
+.top-header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    border-bottom: 1px solid #E8EBF2;
+
+}
+.header-logo {
+    height: 60px; /* Defina a altura desejada para o seu logo */
+    width: auto; /* Mantém a proporção da imagem */
+    /* Se a imagem for muito larga ou estreita, ajuste 'height' ou 'width' */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    
+}
+
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;}
+
+.logo-placeholder {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #B0B0B0;
+    letter-spacing: 1px;
+}
+
+.help-link {
+    color: #004080;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.help-link:hover { text-decoration: underline; }
+
+/* --- 2. Barra de Navegação Principal (Azul) --- */
+.main-nav {
+    background-color: #004080;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.5rem 1.2rem;
+    display: block;
+    font-weight: 500;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    border-bottom: 4px solid transparent; 
+    margin: 0 15px;
+}
+
+.nav-links li a:hover {
+    color: #709CE3;
+}
+
+
+.icons { 
+    display: flex;
+    gap: 2rem;
+}
+
+.icons img {
+    /* Aqui você define o novo tamanho. Exemplo: */
+    width: 30px; 
+    height: 30px;
+}
+
+/* --- 3. Conteúdo Principal e Cards (Layout Comum) --- */
+.dashboard-container {
+    display: flex;
+    gap: 2rem;
+    padding: 2.5rem;
+    width: 100%;
+}
+
+/* Centralização do card na tela */
+.dashboard-container.centered-content {
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem 2.5rem;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Card mais largo para a tabela de Histórico */
+.extra-hours-card { 
+    flex-basis: 75%; 
+    min-width: 800px; /* Garante espaço suficiente para as 5 colunas */
+    padding: 1.5rem 2rem 2.5rem 2rem;
+}
+
+.extra-hours-card h2 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* --- 4. Estilos da Tabela de Histórico --- */
+
+/* Filtros */
+.history-filters {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+}
+
+.filter-group label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-right: 10px;
+    color: #4A4A4A;
+    text-transform: uppercase;
+}
+
+.filter-input {
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000000;
+    text-align: center;
+    width: 250px;
+}
+
+.filter-input.month-input {
+    width: 120px;
+}
+
+/* Tabela */
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ajuda a manter o layout fixo */
+    text-align: center;
+}
+
+.history-table thead tr {
+    border-bottom: 3px solid #004080;
+    color: #4A4A4A;
+}
+
+.history-table th {
+    padding: 0.8rem 0.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-right: 1px solid #E8EBF2;
+}
+
+.history-table th:last-child {
+    border-right: none;
+    font-size: 0.8rem; /* Fonte menor para o texto "TOTAL DE HORAS MENSAIS" */
+}
+
+/* Definição de Largura das Colunas */
+.history-table .col-data { width: 15%; }
+.history-table .col-horas { width: 15%; }
+.history-table .col-aval { width: 20%; }
+.history-table .col-desc { width: 30%; }
+.history-table .col-total-mes { width: 20%; } /* Garante que ocupe o restante */
+
+
+.history-table tbody tr {
+    border-bottom: 1px solid #E8EBF2;
+}
+
+.history-table td {
+    padding: 1rem 0.5rem;
+    color: #4A4A4A;
+    font-size: 1rem;
+    font-weight: 400;
+    border-right: 1px solid #E8EBF2;
+}
+.history-table td:last-child {
+    border-right: none;
+}
+
+/* Células de dados específicos */
+.history-table td:nth-child(2), /* Total de Horas */
+.history-table td:nth-child(3) { /* Avaliação */
+    font-weight: 700;
+}
+
+/* Coluna Total de Horas Mensais */
+.total-horas-mes {
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Cores de Avaliação (reutilizadas) */
+.status-muitobom { color: #3CB371; }
+.status-bom { color: #5CB85C; }
+/* Inclua outras cores se estiverem no seu CSS original: neutro, ruim, muitoruim */
+
+
+/* --- 5. Estilo "Ativar o" --- */
+.activar-o {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    color: #999;
+    z-index: 1;
+}

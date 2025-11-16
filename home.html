@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <!-- MENU SUPERIOR -->
+    <header class="top-header">
+        <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Fortes" class="header-logo">
+        </div> <a href="ajuda.html" class="help-link">AJUDA/ DOCUMENTAÇÃO</a>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="pedido.html">Pedido</a></li>
+            <li><a href="pagamento.html">Pagamento</a></li>
+            <li><a href="historico.html">Histórico</a></li>
+            <li><a href="seguranca.html">Segurança</a></li>
+        </ul>
+         <div class="icons">
+            <span class="icon"><a href="notificacao.html"><img src="Alarm.png"></a></span>
+            <span class="icon"><a href="usuario.html"><img src="User Male.png"></a></span>
+            <span class="icon"><a href="login.html"><img src="Open Pane.png"></a></span>
+        </div>
+    </nav>
+<!-- CONTEÚDO CENTRAL -->
+    <main class="dashboard-container">
+
+        <section class="card saldo-card">
+            <h2>Saldo Atual de Horas</h2>
+            <div class="saldo-valor">+45:30</div>
+        </section>
+
+        <section class="card historico-card">
+            <h2>Historico de Lançamentos</h2>
+            <table class="historico-table">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Total Horas</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>29/03/2025</td>
+                        <td>15H</td>
+                        <td><span class="status status-aprovado">APROVADO</span></td>
+                    </tr>
+                    <tr>
+                        <td>29/03/2025</td>
+                        <td>10H</td>
+                        <td><span class="status status-recusado">RECUSADO</span></td>
+                    </tr>
+                    <tr>
+                        <td>29/03/2025</td>
+                        <td>16H</td>
+                        <td><span class="status status-pendente">PENDENTE</span></td>
+                    </tr>
+                    <tr>
+                        <td>29/03/2025</td>
+                        <td>16H</td>
+                        <td><span class="status status-aprovado">APROVADO</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+</body>
+</html>
